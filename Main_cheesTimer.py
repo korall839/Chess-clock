@@ -35,9 +35,10 @@ class MyApp(App):
             global f
             while float(self.b.text)>0 and float(self.d.text)>0:
                 if self.a == 0:
-                    self.b.text=str(float(self.b.text)-float(0.1))
+                    self.b.text=str(round(float(self.b.text)-(1/10),1))
                 elif self.a == 1:
-                    self.d.text=str(float(self.d.text)-0.1)
+                    self.d.text=str(round(float(self.d.text)-(1/10),1))
+                    
                 else:
                     pass
                 time.sleep(0.1)
